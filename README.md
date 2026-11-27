@@ -2,7 +2,7 @@
 
 # 💫 About Me:
 
-Hi, I'm Tristan! 👋 I am a Software Engineer and Applied Researcher passionate about building robust systems and exploring the frontiers of AI and Machine Learning. I thrive at the intersection of development and research, constantly seeking out new technologies to solve complex problems and push technical boundaries
+Hi, I'm Tristan! 👋 I'm a Software Engineer and Applied Researcher who enjoys building robust systems and exploring the possibilities of AI and Machine Learning. I work across software development and research, turning ideas into practical solutions and taking on complex technical challenges.
 
 <p>
 	<a href="https://instagram.com/tristan_ng04"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram" /></a>
